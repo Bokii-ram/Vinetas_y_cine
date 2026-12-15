@@ -1,0 +1,10 @@
+/* Hoja de estilos común a todas las vistas (RF7) */
+
+.titulo {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.mensaje {
+    -fx-text-fill: #234f70;
+}
