@@ -1,9 +1,9 @@
 package cl.duoc.vinetacine.repository;
 
-import cl.duoc.vinetacine.dao.ArticuloDAOMySQL;
+import cl.duoc.vinetacine.dao.ArticuloDAO;
 import cl.duoc.vinetacine.dao.IArticuloDAO;
 import cl.duoc.vinetacine.dao.IProveedorDAO;
-import cl.duoc.vinetacine.dao.ProveedorDAOMySQL;
+import cl.duoc.vinetacine.dao.ProveedorDAO;
 import cl.duoc.vinetacine.modelo.Articulo;
 import cl.duoc.vinetacine.modelo.Comic;
 import cl.duoc.vinetacine.modelo.EstadoArticulo;
@@ -18,7 +18,7 @@ public class Repository {
     private final IProveedorDAO proveedorDAO;
 
     public Repository() {
-        this(new ArticuloDAOMySQL(), new ProveedorDAOMySQL());
+        this(new ArticuloDAO(), new ProveedorDAO());
     }
 
     public Repository(IArticuloDAO articuloDAO, IProveedorDAO proveedorDAO) {
